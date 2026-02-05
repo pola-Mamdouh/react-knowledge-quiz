@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quizStart .boxes .box,
+.results .boxes .box {
+    @apply px-3 py-5 flex justify-center items-center flex-col w-full gap-1 rounded
+}
+
+.quizStart .boxes .box h3,
+.results .boxes .box h3{
+    font-weight: bold;
+
+}
+.icon-text {
+    @apply  flex justify-center items-center flex-col gap-2
+}
+.icon-text .text {
+    @apply text-xl font-bold
+}
+.quizRules ul li span {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #86c4f1df;
+    color: #1c6395;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 600;
+}
+.quizRules ul li {
+    display: flex;
+    align-items: center; 
+    gap: 5px;
+    font-size: 12px;
+    color: #777;
+    font-weight: 600;
+
+}
+
+.questions .answers .answer {
+    @apply cursor-pointer text-gray-500 font-semibold text-sm border-2 border-gray-400 rounded p-2 text-start
+}
+
+.selected {
+    @apply bg-gray-400 shadow
+}
+
+.correct {
+    @apply bg-green-100 
+}
+
+.review ul li{
+    @apply text-sm rounded p-2
+}
